@@ -1,0 +1,28 @@
+.home-page {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 24px;
+}
+
+.home-cta {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  background: #eaf0ff;
+  padding: 16px;
+  border-radius: 10px;
+  margin-bottom: 18px;
+}
+
+.home-cta a {
+  display: inline-block;
+  padding: 10px 16px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+  color: #fff;
+}
+
+.login-link { background: #0066ff; }
+
+.reset-link { background: #009d43; }

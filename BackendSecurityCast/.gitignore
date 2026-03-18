@@ -1,0 +1,14 @@
+*.pyc
+__pycache__/
+*.py[cod]
+*$py.class
+db.sqlite3
+.env
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.venv/
+venv/
+mysql_data/

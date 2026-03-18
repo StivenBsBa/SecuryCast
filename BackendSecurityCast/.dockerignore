@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+.env
+.venv/
+venv/
+
+# Git
+.git
+.gitignore
+
+# IDEs
+.vscode/
+.idea/
+
+
+# OS
+.DS_Store
+
+# Logs
+*.log
+
+# Env files
+.env.*
+
+# Docs
+*.md
+!README.md
+
+# Test / coverage
+.coverage
+htmlcov/
+
+# Node (por si acaso frontend después)
+node_modules/
+
+# Misc
+*.sqlite3

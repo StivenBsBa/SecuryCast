@@ -1,0 +1,93 @@
+:root {
+  --bg: #f7f8fc;
+  --surface: #ffffff;
+  --text: #1d2b44;
+  --muted: #6e7e95;
+  --primary: #2e88ff;
+  --secondary: #1a7f9f;
+  --danger: #e53e3e;
+  --success: #2e8a4f;
+  --border: #dde2ee;
+  --shadow: 0 12px 32px rgba(31, 55, 97, 0.15);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(135deg, #e8ecff 0%, #f7f9ff 100%);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+button, input, select, textarea {
+  font: inherit;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+.main-container {
+  width: min(1024px, 94%);
+  margin: 0 auto;
+  padding: 24px 0 64px;
+}
+
+.panel {
+  background: var(--surface);
+  border-radius: 16px;
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  padding: 24px;
+}
+
+.card {
+  background: var(--surface);
+  border-radius: 14px;
+  border: 1px solid var(--border);
+  box-shadow: 0 10px 30px rgba(28, 38, 58, 0.08);
+}
+
+h1, h2, h3 {
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+input, select, button, textarea {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+}
+
+button {
+  background: var(--primary);
+  color: white;
+  border: none;
+  cursor: pointer;
+  transition: transform .16s ease, background .16s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  background: #1f79e1;
+}
+
+small {
+  color: var(--muted);
+}

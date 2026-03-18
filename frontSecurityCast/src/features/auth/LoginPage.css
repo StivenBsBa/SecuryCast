@@ -1,0 +1,88 @@
+.login-container {
+  max-width: 500px;
+  margin: 40px auto;
+  border-radius: 14px;
+  padding: 24px;
+  background: linear-gradient(to bottom right, #f2f6ff 0%, #ffffff 100%);
+  border: 1px solid #dfe9f6;
+  box-shadow: 0 12px 36px rgba(15, 33, 62, 0.14);
+}
+
+.login-container h1 {
+  margin-top: 0;
+  margin-bottom: 18px;
+  color: #0f1f45;
+  text-align: center;
+}
+
+.auth-form {
+  display: grid;
+  gap: 14px;
+}
+
+.auth-form label {
+  display: grid;
+  gap: 6px;
+  font-weight: 700;
+  color: #1f2b4c;
+}
+
+.auth-form input {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cad4eb;
+  border-radius: 10px;
+  outline: none;
+}
+
+.auth-form input:focus {
+  border-color: #4b85ec;
+}
+
+.auth-form button {
+  background: #2d62eb;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.auth-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.message {
+  margin: 0;
+  padding: 2px 0;
+}
+
+.error {
+  color: #c13d3d;
+}
+
+.login-links {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 16px;
+}
+
+.login-links a {
+  color: #2d62eb;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.divider {
+  text-align: center;
+  margin: 14px 0;
+  color: #586686;
+}
+
+.auth-aux {
+  text-align: center;
+  color: #4f5a76;
+}

@@ -1,0 +1,15 @@
+**/node_modules
+**/__pycache__
+**/*.py[cod]
+**/*.pyo
+**/.git
+**/.env
+**/.venv
+**/venv
+**/.vscode
+**/.idea
+**/.DS_Store
+**/*.log
+backend_data/
+mysql_data/
+frontSecurityCast/dist
